@@ -201,8 +201,8 @@ export const openerBrands: Record<string, OpenerBrandData> = {
     relatedPages: [
       { label: "LiftMaster Openers", title: "LiftMaster Garage Door Openers", href: "/openers/liftmaster" },
       { label: "Chamberlain Openers", title: "Chamberlain Garage Door Openers", href: "/openers/chamberlain" },
+      { label: "Direct-Drive Openers", title: "Direct-Drive Garage Door Openers", href: "/openers/direct-drive" },
       { label: "Belt-Drive Openers", title: "Belt-Drive Garage Door Openers", href: "/openers/belt-drive" },
-      { label: "Chain-Drive Openers", title: "Chain-Drive Garage Door Openers", href: "/openers/chain-drive" },
       { label: "West Chester, OH", title: "Garage Door Services in West Chester, OH", href: "/service-areas/west-chester-oh" },
     ],
     ctaHeading: "Interested in a Genie Opener?",
@@ -270,9 +270,9 @@ export const openerTypes: Record<string, OpenerTypeData> = {
     ],
     relatedPages: [
       { label: "Chain-Drive Openers", title: "Chain-Drive Garage Door Openers", href: "/openers/chain-drive" },
+      { label: "Direct-Drive Openers", title: "Direct-Drive Garage Door Openers", href: "/openers/direct-drive" },
       { label: "Smart Openers", title: "Smart Garage Door Openers", href: "/openers/smart-openers" },
       { label: "LiftMaster", title: "LiftMaster Garage Door Openers", href: "/openers/liftmaster" },
-      { label: "Chamberlain", title: "Chamberlain Garage Door Openers", href: "/openers/chamberlain" },
       { label: "Montgomery, OH", title: "Garage Door Services in Montgomery, OH", href: "/service-areas/montgomery-oh" },
     ],
     ctaHeading: "Upgrade to Whisper-Quiet Operation",
@@ -332,9 +332,9 @@ export const openerTypes: Record<string, OpenerTypeData> = {
     ],
     relatedPages: [
       { label: "Belt-Drive Openers", title: "Belt-Drive Garage Door Openers", href: "/openers/belt-drive" },
+      { label: "Direct-Drive Openers", title: "Direct-Drive Garage Door Openers", href: "/openers/direct-drive" },
       { label: "Smart Openers", title: "Smart Garage Door Openers", href: "/openers/smart-openers" },
       { label: "LiftMaster", title: "LiftMaster Garage Door Openers", href: "/openers/liftmaster" },
-      { label: "Genie", title: "Genie Garage Door Openers", href: "/openers/genie" },
       { label: "Blue Ash, OH", title: "Garage Door Services in Blue Ash, OH", href: "/service-areas/blue-ash-oh" },
     ],
     ctaHeading: "Need a Reliable, Affordable Opener?",
@@ -395,13 +395,74 @@ export const openerTypes: Record<string, OpenerTypeData> = {
     relatedPages: [
       { label: "Belt-Drive Openers", title: "Belt-Drive Garage Door Openers", href: "/openers/belt-drive" },
       { label: "Chain-Drive Openers", title: "Chain-Drive Garage Door Openers", href: "/openers/chain-drive" },
+      { label: "Direct-Drive Openers", title: "Direct-Drive Garage Door Openers", href: "/openers/direct-drive" },
       { label: "LiftMaster", title: "LiftMaster Garage Door Openers", href: "/openers/liftmaster" },
-      { label: "Chamberlain", title: "Chamberlain Garage Door Openers", href: "/openers/chamberlain" },
       { label: "Genie", title: "Genie Garage Door Openers", href: "/openers/genie" },
     ],
     ctaHeading: "Make Your Garage Smarter",
     ctaSubtitle:
       "Get a free quote on smart opener installation in Cincinnati, Mason, or anywhere in Greater OH.",
+  },
+  "direct-drive": {
+    slug: "direct-drive",
+    name: "Direct-Drive & Side-Mount Openers",
+    title: "Direct-Drive & Side-Mount Garage Door Openers – Cincinnati & Mason, OH",
+    metaDescription:
+      "Direct-drive and side-mount garage door opener installation in Cincinnati, Mason, and Greater OH. Ultra-quiet with only one moving part. $350–$600 installed by Artisan Door Co.",
+    eyebrow: "Fewest Moving Parts",
+    heroSubtitle:
+      "The quietest and most reliable garage door opener design available. A direct-drive motor travels along a stationary rail — one moving part, virtually zero vibration. Side-mount variants free up ceiling space entirely.",
+    stats: [
+      { value: "1", label: "Moving Part" },
+      { value: "$350–$600", label: "Installed Price Range" },
+      { value: "Ultra", label: "Quiet Operation" },
+      { value: "Genie", label: "Primary Brand" },
+    ],
+    overview: {
+      heading: "Direct-Drive & Side-Mount Openers for Cincinnati Homes",
+      paragraphs: [
+        "Direct-drive garage door openers flip the traditional design on its head. Instead of a motor driving a chain or belt, the <strong>motor itself travels along a stationary rail</strong>. With only one moving part, direct-drive units produce virtually no vibration and are among the quietest openers money can buy — ideal for Mason, Montgomery, and Indian Hill homes with living spaces above or adjacent to the garage.",
+        "Side-mount (also called wall-mount or jackshaft) openers take the concept further by <strong>mounting directly to the wall beside the garage door</strong> instead of the ceiling. This frees up overhead space for storage, ceiling-mounted racks, or high-lift door configurations. They are especially popular in garages with low ceilings, cathedral ceilings, or obstructed overhead space.",
+        "Artisan Door Co. installs direct-drive openers from <strong>Genie</strong> and wall-mount units from <strong>LiftMaster</strong> across the Greater Cincinnati area. Installed pricing ranges from <strong>$350–$600</strong> depending on the model, motor strength, and smart-home features. Every installation includes safety sensors, secure remote programming, and our workmanship guarantee.",
+      ],
+    },
+    faqs: [
+      {
+        question: "How much does a direct-drive opener cost installed in Cincinnati?",
+        answer:
+          "Direct-drive and side-mount openers typically cost <strong>$350–$600 installed</strong> in the Cincinnati and Mason area. Genie direct-drive models are at the lower end, while LiftMaster wall-mount units with battery backup and smart features sit at the higher end.",
+      },
+      {
+        question: "How is a direct-drive opener different from a belt-drive?",
+        answer:
+          "A belt-drive uses a motor mounted at one end that moves a rubber belt back and forth. A direct-drive opener has <strong>the motor itself ride along a stationary rail</strong> — there is no belt, no chain, and only one moving part. This makes direct-drive units even quieter than belt drives and significantly reduces long-term maintenance.",
+      },
+      {
+        question: "Which brands make direct-drive and side-mount openers?",
+        answer:
+          "<strong>Genie</strong> is the leading manufacturer of residential direct-drive openers with their patented motor-on-rail design. <strong>LiftMaster</strong> offers wall-mount (jackshaft) models that mount beside the door instead of on the ceiling. Artisan Door Co. installs both across Cincinnati, Mason, and Greater OH.",
+      },
+      {
+        question: "Do direct-drive openers require less maintenance?",
+        answer:
+          "Yes. With <strong>only one moving part</strong>, there is no chain to lubricate, no belt to inspect, and no gear assembly to wear out. Direct-drive openers are essentially maintenance-free beyond periodic safety sensor checks and remote battery replacement. This makes them a great long-term investment for Ohio homeowners.",
+      },
+      {
+        question: "When should I choose a side-mount opener over a ceiling-mount?",
+        answer:
+          "Side-mount (wall-mount) openers are the best choice when you have <strong>limited ceiling clearance, cathedral ceilings, or want to reclaim overhead space</strong> for storage or ceiling-mounted racks. They are also ideal for high-lift and vertical-lift door configurations that traditional ceiling-mount openers cannot handle.",
+      },
+    ],
+    relatedPages: [
+      { label: "Belt-Drive Openers", title: "Belt-Drive Garage Door Openers", href: "/openers/belt-drive" },
+      { label: "Chain-Drive Openers", title: "Chain-Drive Garage Door Openers", href: "/openers/chain-drive" },
+      { label: "Smart Openers", title: "Smart Garage Door Openers", href: "/openers/smart-openers" },
+      { label: "Genie", title: "Genie Garage Door Openers", href: "/openers/brands/genie" },
+      { label: "LiftMaster", title: "LiftMaster Garage Door Openers", href: "/openers/brands/liftmaster" },
+    ],
+    ctaHeading: "Interested in a Direct-Drive or Side-Mount Opener?",
+    ctaSubtitle:
+      "Get a free quote on direct-drive or side-mount opener installation in Cincinnati, Mason, or anywhere in Greater OH.",
   },
 };
 

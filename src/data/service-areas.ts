@@ -28,7 +28,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       heading: "Garage Door Services in Mason, OH",
       paragraphs: [
         "Mason, OH is a thriving community of over 33,000 residents located in <strong>Warren County, roughly 15 minutes from our Morrow headquarters</strong>. With a mix of established neighborhoods and rapidly growing subdivisions, Mason homeowners rely on Artisan Door Co. for everything from <strong>broken spring repair to full garage door replacements</strong>.",
-        "We service all major brands — including <strong>Clopay, Amarr, Wayne Dalton, LiftMaster, Chamberlain, and Genie</strong> — across Mason zip codes 45040 and 45050. Whether you live near the Heritage Oak subdivision, Kings Island, or downtown Mason, our trucks are typically on-site within the hour.",
+        "We service all major brands — including <strong>Clopay, Amarr, Invicta, LiftMaster, Chamberlain, and Genie</strong> — across Mason zip codes 45040 and 45050. Whether you live near the Heritage Oak subdivision, Kings Island, or downtown Mason, our trucks are typically on-site within the hour.",
         "Mason's diverse housing stock means we see everything from <strong>standard 8×7 single-car doors to oversized 18×8 carriage-house doors</strong>. Our team carries a full inventory of springs, cables, rollers, and panels so most repairs are completed in a single visit.",
       ],
     },
@@ -56,7 +56,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       {
         question: "What garage door brands do you service in Mason, OH?",
         answer:
-          "We service <strong>all major brands</strong> including Clopay, Amarr, Wayne Dalton, CHI, LiftMaster, Chamberlain, and Genie. If your door or opener has a name on it, chances are we have worked on it.",
+          "We service <strong>all major brands</strong> including Clopay, Amarr, CHI, Invicta, LiftMaster, Chamberlain, and Genie. If your door or opener has a name on it, chances are we have worked on it.",
       },
     ],
     relatedPages: [
@@ -64,7 +64,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       { label: "West Chester, OH", title: "Garage Door Services in West Chester, OH", href: "/service-areas/west-chester-oh" },
       { label: "Loveland, OH", title: "Garage Door Services in Loveland, OH", href: "/service-areas/loveland-oh" },
       { label: "LiftMaster Openers", title: "LiftMaster Garage Door Openers", href: "/openers/liftmaster" },
-      { label: "Clopay Doors", title: "Clopay Garage Doors", href: "/doors/clopay" },
+      { label: "Clopay Doors", title: "Clopay Garage Doors", href: "/brands/clopay" },
     ],
   },
 
@@ -81,7 +81,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       heading: "Garage Door Services in Montgomery, OH",
       paragraphs: [
         "Montgomery, OH is an affluent community of roughly 10,000 residents nestled in <strong>Hamilton County, about 25 minutes northwest of our Morrow headquarters</strong>. Known for its tree-lined streets, top-rated schools, and meticulously maintained homes, Montgomery demands a level of craftsmanship that Artisan Door Co. is built to deliver.",
-        "Many Montgomery homes feature <strong>custom carriage-house garage doors, wood overlays, and designer hardware</strong> that require specialized knowledge to install and repair. Our team works with premium lines from Clopay, Amarr, and Wayne Dalton to match the architectural character of each property.",
+        "Many Montgomery homes feature <strong>custom carriage-house garage doors, wood overlays, and designer hardware</strong> that require specialized knowledge to install and repair. Our team works with premium lines from Clopay, Amarr, and Invicta to match the architectural character of each property.",
         "From routine <strong>spring and cable repairs to full door replacements and smart opener upgrades</strong>, we provide end-to-end garage door service in Montgomery. Our trucks carry extensive parts inventory, so most repairs are completed in a single trip.",
       ],
     },
@@ -188,7 +188,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       paragraphs: [
         "Cincinnati is the <strong>urban core of our service area</strong>, home to over 300,000 residents and countless neighborhoods — each with distinct architectural character. Located about 35 minutes from our Morrow, OH headquarters, we serve Cincinnati's east side, west side, and every community in between.",
         "Cincinnati's housing diversity means we work on everything from <strong>historic Victorian carriage houses in Mount Adams to modern insulated steel doors in newer Anderson Township developments</strong>. Whether you need a period-appropriate wood door for a renovation or a durable, low-maintenance steel door for a new build, Artisan Door Co. has you covered.",
-        "We install and service doors from <strong>Clopay, Amarr, Wayne Dalton, and CHI</strong>, paired with openers from <strong>LiftMaster, Chamberlain, and Genie</strong>. Our Cincinnati customers count on us for fast spring repairs, panel replacements, weathersealing, and complete garage door upgrades.",
+        "We install and service doors from <strong>Clopay, Amarr, CHI, and Invicta</strong>, paired with openers from <strong>LiftMaster, Chamberlain, and Genie</strong>. Our Cincinnati customers count on us for fast spring repairs, panel replacements, weathersealing, and complete garage door upgrades.",
       ],
     },
     faqs: [
@@ -240,7 +240,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       heading: "Garage Door Services in West Chester, OH",
       paragraphs: [
         "West Chester Township is a <strong>booming suburban community of over 60,000 residents in Butler County</strong>, approximately 25 minutes from our Morrow headquarters. With a mix of new-construction subdivisions, established neighborhoods, and commercial properties, West Chester keeps our team busy year-round.",
-        "New developments in West Chester often spec <strong>insulated steel doors with contemporary flush-panel or carriage-house designs</strong>. We install these from Clopay, Amarr, and Wayne Dalton, ensuring each door meets the subdivision's architectural guidelines and the homeowner's style preferences.",
+        "New developments in West Chester often spec <strong>insulated steel doors with contemporary flush-panel or carriage-house designs</strong>. We install these from Clopay, Amarr, and Invicta, ensuring each door meets the subdivision's architectural guidelines and the homeowner's style preferences.",
         "For existing homes, we handle <strong>spring repairs, cable replacements, panel swaps, weathersealing, and opener upgrades</strong>. West Chester homeowners appreciate our transparent pricing, same-day availability for urgent repairs, and the fact that we carry parts on every truck.",
       ],
     },
@@ -316,7 +316,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       {
         question: "Can you install an insulated garage door in Blue Ash, OH?",
         answer:
-          "Absolutely. Insulated doors are popular in Blue Ash, especially for <strong>attached garages that affect home energy efficiency</strong>. We install insulated steel and composite doors with R-values up to R-18 from Clopay, Amarr, and Wayne Dalton.",
+          "Absolutely. Insulated doors are popular in Blue Ash, especially for <strong>attached garages that affect home energy efficiency</strong>. We install insulated steel and composite doors with R-values up to R-18 from Clopay, Amarr, and Invicta.",
       },
       {
         question: "What smart openers do you recommend for Blue Ash homes?",
@@ -364,7 +364,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       {
         question: "How much does a new garage door cost in Loveland, OH?",
         answer:
-          "A standard residential garage door installed in Loveland typically costs <strong>$900–$2,200</strong>, depending on size, material, and insulation. We offer free in-home estimates and can show you samples from Clopay, Amarr, and Wayne Dalton.",
+          "A standard residential garage door installed in Loveland typically costs <strong>$900–$2,200</strong>, depending on size, material, and insulation. We offer free in-home estimates and can show you samples from Clopay, Amarr, and Invicta.",
       },
       {
         question: "Can you fix a garage door that won't close in Loveland?",
@@ -412,7 +412,7 @@ export const serviceAreas: Record<string, ServiceAreaData> = {
       {
         question: "Do you install garage doors in new Maineville subdivisions?",
         answer:
-          "Yes. We work with <strong>homeowners and builders in Maineville's growing subdivisions</strong>, installing new doors from Clopay, Amarr, and Wayne Dalton that meet community standards and HOA guidelines.",
+          "Yes. We work with <strong>homeowners and builders in Maineville's growing subdivisions</strong>, installing new doors from Clopay, Amarr, and Invicta that meet community standards and HOA guidelines.",
       },
       {
         question: "How much does a garage door opener cost in Maineville, OH?",

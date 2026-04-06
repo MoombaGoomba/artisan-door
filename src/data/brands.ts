@@ -289,9 +289,8 @@ const clopay: BrandData = {
   relatedPages: [
     { label: "Amarr", title: "Amarr Garage Doors", href: "/brands/amarr" },
     { label: "C.H.I.", title: "C.H.I. Overhead Doors", href: "/brands/chi" },
-    { label: "Wayne Dalton", title: "Wayne Dalton Garage Doors", href: "/brands/wayne-dalton" },
-    { label: "CGI", title: "CGI Garage Doors", href: "/brands/cgi" },
-    { label: "All Doors", title: "Door Styles & Types", href: "/doors" },
+    { label: "Invicta", title: "Invicta Garage Doors", href: "/brands/invicta" },
+    { label: "All Styles", title: "Door Styles & Types", href: "/styles" },
   ],
   ctaHeading: "Ready to see Clopay on your home?",
   ctaSubtitle:
@@ -469,9 +468,8 @@ const amarr: BrandData = {
   relatedPages: [
     { label: "Clopay", title: "Clopay Garage Doors", href: "/brands/clopay" },
     { label: "C.H.I.", title: "C.H.I. Overhead Doors", href: "/brands/chi" },
-    { label: "Wayne Dalton", title: "Wayne Dalton Garage Doors", href: "/brands/wayne-dalton" },
-    { label: "CGI", title: "CGI Garage Doors", href: "/brands/cgi" },
-    { label: "All Doors", title: "Door Styles & Types", href: "/doors" },
+    { label: "Invicta", title: "Invicta Garage Doors", href: "/brands/invicta" },
+    { label: "All Styles", title: "Door Styles & Types", href: "/styles" },
   ],
   ctaHeading: "Ready to see Amarr on your home?",
   ctaSubtitle:
@@ -647,9 +645,8 @@ const chi: BrandData = {
   relatedPages: [
     { label: "Clopay", title: "Clopay Garage Doors", href: "/brands/clopay" },
     { label: "Amarr", title: "Amarr Garage Doors", href: "/brands/amarr" },
-    { label: "Wayne Dalton", title: "Wayne Dalton Garage Doors", href: "/brands/wayne-dalton" },
-    { label: "CGI", title: "CGI Garage Doors", href: "/brands/cgi" },
-    { label: "All Doors", title: "Door Styles & Types", href: "/doors" },
+    { label: "Invicta", title: "Invicta Garage Doors", href: "/brands/invicta" },
+    { label: "All Styles", title: "Door Styles & Types", href: "/styles" },
   ],
   ctaHeading: "Ready to see C.H.I. on your home?",
   ctaSubtitle:
@@ -657,230 +654,51 @@ const chi: BrandData = {
 };
 
 /* ========================================================================== */
-/*  WAYNE DALTON                                                              */
+/*  INVICTA                                                                   */
 /* ========================================================================== */
 
-const wayneDaltonFaqs: { question: string; answer: string }[] = [
+const invictaFaqs: { question: string; answer: string }[] = [
   {
-    question: "Is Artisan Door Co. an authorized Wayne Dalton dealer?",
+    question: "What is Invicta and is Artisan Door Co. an authorized dealer?",
     answer:
-      "Yes. Artisan Door Co. is a <strong>factory-authorized Wayne Dalton dealer</strong> serving Mason, Montgomery, Indian Hill, West Chester, and the greater Cincinnati area. Wayne Dalton doors are available through both dealer and retail channels, but professional installation through an authorized dealer ensures proper warranty coverage.",
+      "Invicta is a <strong>dealer-exclusive garage door brand</strong> that delivers premium steel construction at competitive pricing. Artisan Door Co. is one of a select number of authorized Invicta dealers in the Cincinnati area, giving you access to their full lineup with proper warranty coverage.",
   },
   {
-    question: "What is Wayne Dalton known for?",
+    question: "Why would I choose Invicta over a bigger brand like Clopay or Amarr?",
     answer:
-      "Wayne Dalton has been building garage doors since <strong>1954</strong> and is known for innovation in insulation technology, pinch-resistant panel design, and wind-load engineering. Their TorqueMaster spring system is enclosed inside the torsion tube for added safety. They offer one of the broadest product lines in the industry.",
+      "Invicta is a <strong>dealer-exclusive brand</strong>, which means you will not see the same door on every house in your neighborhood. The product quality is on par with the major manufacturers, but the exclusivity and competitive pricing give you a distinct advantage. Many of our Mason and Montgomery customers choose Invicta specifically because they want something different.",
   },
   {
-    question: "Which Wayne Dalton door is best for Cincinnati winters?",
+    question: "What collections does Invicta offer?",
     answer:
-      "The <strong>Wayne Dalton Classic Steel Model 9100 and 9600 offer up to R-17.5 insulation</strong>, which is among the highest available in their lineup. For homes in Mason, Montgomery, and Indian Hill where garages are often attached to living spaces, this level of insulation makes a measurable difference in energy efficiency.",
+      "Invicta offers three main product lines: the <strong>Series 100 (value steel), Series 200 (insulated mid-range), and Series 300 (premium insulated)</strong>. Each series is available in raised panel, carriage house, and contemporary styles. The Series 300 is our best-seller for homeowners who want strong insulation at a competitive price.",
   },
   {
-    question: "Does Wayne Dalton make a fiberglass garage door?",
+    question: "How does Invicta pricing compare to other brands?",
     answer:
-      "Yes. The <strong>Wayne Dalton Designer Fiberglass series</strong> is one of the few fiberglass options on the market. Fiberglass resists denting, does not rust, and handles Ohio humidity without warping. It is a premium choice that works particularly well on homes in flood-prone areas near the Little Miami River corridor.",
+      "Invicta doors are typically <strong>10 to 20 percent less expensive</strong> than comparable models from Clopay or C.H.I. at equivalent insulation and gauge levels. Because Invicta is a newer brand with lower marketing overhead, the savings get passed through to the homeowner. Installed pricing in the Cincinnati area starts around $950.",
   },
   {
-    question: "How much does a Wayne Dalton door cost installed in Cincinnati?",
+    question: "Does Invicta offer a lifetime warranty?",
     answer:
-      "Installed pricing in the Mason/Cincinnati market typically ranges from <strong>$1,000 for a basic Classic Steel to $3,800+ for a Designer Fiberglass or fully loaded Carriage House</strong>. We provide free on-site measurements and itemized estimates so you know exactly what to expect.",
+      "Yes. Every Invicta residential door comes with a <strong>lifetime limited warranty</strong> on the door sections, which is consistent with what Clopay, Amarr, and C.H.I. offer. The warranty covers manufacturing defects in materials and workmanship for as long as the original purchaser owns the home.",
   },
   {
-    question: "Does Wayne Dalton offer commercial garage doors?",
+    question: "Can I get an Invicta door in a carriage house style?",
     answer:
-      "Yes. The <strong>Wayne Dalton ThermoMark series</strong> is designed for commercial and light industrial applications. We install ThermoMark doors for businesses throughout the Greater Cincinnati area, including warehouses, fire stations, and retail storefronts. Commercial installations come with separate warranty terms.",
+      "Absolutely. Invicta offers <strong>carriage house designs across all three series</strong>. The Series 200 and Series 300 carriage house models include decorative hardware and window inserts as standard. They are a popular choice in Montgomery, Indian Hill, and the historic neighborhoods of Cincinnati where carriage house doors complement the existing architecture.",
   },
 ];
 
-const wayneDalton: BrandData = {
-  slug: "wayne-dalton",
-  name: "Wayne Dalton",
-  title: "Wayne Dalton Garage Doors Cincinnati | Authorized Dealer | Artisan Door Co.",
+const invicta: BrandData = {
+  slug: "invicta",
+  name: "Invicta",
+  title: "Invicta Garage Doors Cincinnati | Authorized Dealer | Artisan Door Co.",
   metaDescription:
-    "Authorized Wayne Dalton dealer in Mason & Cincinnati OH. Classic Steel, Carriage House, Designer Fiberglass & ThermoMark commercial doors. Lifetime warranty. Free quotes.",
-  eyebrow: "Authorized Wayne Dalton Dealer",
+    "Authorized Invicta dealer in Mason & Cincinnati OH. Series 100, 200 & 300 steel doors. Dealer-exclusive, lifetime warranty. Free estimates.",
+  eyebrow: "Authorized Invicta Dealer",
   heroSubtitle:
-    "Seven decades of engineering innovation, installed by a local team that treats your home like their own. Full residential and commercial lineup with lifetime warranty.",
-  stats: [
-    { value: "1954", label: "Founded" },
-    { value: "R-17.5", label: "Max Insulation" },
-    { value: "Lifetime", label: "Warranty" },
-    { value: "Dealer + Retail", label: "Availability" },
-  ],
-  overview: {
-    heading: "Why Cincinnati homeowners choose Wayne Dalton",
-    paragraphs: [
-      "Wayne Dalton has been a pioneer in the garage door industry since 1954. They introduced the pinch-resistant panel design that is now an industry standard and developed the TorqueMaster spring system that encloses the torsion spring inside the tube for safer operation. When it comes to engineering, Wayne Dalton leads the way.",
-      "Their product lineup covers every segment from budget-friendly Classic Steel to the premium Designer Fiberglass series. They are also one of the few residential brands with a dedicated commercial line (ThermoMark), making them a natural choice for property owners who need both residential and commercial doors from a single trusted manufacturer.",
-      "Artisan Door Co. installs the full Wayne Dalton catalog across the Cincinnati metro. Whether you need a straightforward steel replacement for a rental property in West Chester or a custom fiberglass door for a waterfront home in Loveland, we will match the right Wayne Dalton product to your needs.",
-    ],
-  },
-  collections: [
-    {
-      tier: "Good",
-      name: "Classic Steel",
-      description:
-        "Versatile steel raised-panel doors available in multiple profiles and insulation levels. The workhorse of the Wayne Dalton lineup, popular for both new construction and replacement projects.",
-      specs: [
-        { label: "Material", value: "Steel" },
-        { label: "Insulation", value: "R-6.5 to R-17.5" },
-        { label: "Gauge", value: "25-gauge or 24-gauge" },
-        { label: "Colors", value: "11+ factory finishes" },
-        { label: "Windows", value: "Optional" },
-      ],
-      price: "From ~$1,000 installed",
-    },
-    {
-      tier: "Better",
-      name: "Carriage House",
-      description:
-        "Steel carriage house doors with decorative overlays and hardware. Authentic styling with the durability and low maintenance of steel construction.",
-      specs: [
-        { label: "Material", value: "Steel / Composite overlay" },
-        { label: "Insulation", value: "R-7.4 to R-16.22" },
-        { label: "Gauge", value: "24-gauge" },
-        { label: "Colors", value: "10+ factory finishes" },
-        { label: "Windows", value: "6 insert styles" },
-      ],
-      price: "From ~$1,700 installed",
-    },
-    {
-      tier: "Premium",
-      name: "Designer Fiberglass",
-      description:
-        "Fiberglass doors that resist denting, rusting, and warping. A premium material choice for homeowners who want durability beyond what steel can offer, especially in humid climates.",
-      specs: [
-        { label: "Material", value: "Fiberglass" },
-        { label: "Insulation", value: "R-7.4 to R-10.25" },
-        { label: "Construction", value: "Fiberglass skin, steel frame" },
-        { label: "Colors", value: "6+ woodgrain finishes" },
-        { label: "Windows", value: "Optional decorative" },
-      ],
-      price: "From ~$2,800 installed",
-    },
-    {
-      tier: "Commercial",
-      name: "ThermoMark",
-      description:
-        "Insulated steel doors engineered for commercial and light industrial use. Wind-load rated, available in large sizes, and built for high-cycle operation.",
-      specs: [
-        { label: "Material", value: "Steel" },
-        { label: "Insulation", value: "R-9 to R-17.5" },
-        { label: "Gauge", value: "24-gauge" },
-        { label: "Wind load", value: "Available" },
-        { label: "Sizes", value: "Up to 24ft wide" },
-      ],
-      price: "From ~$2,200 installed",
-    },
-  ],
-  pricing: [
-    {
-      tier: "Good",
-      name: "Classic Steel",
-      range: "$1,000 - $1,600",
-      includes: [
-        "Steel raised-panel door",
-        "R-6.5 polystyrene insulation",
-        "TorqueMaster spring system",
-        "Professional installation",
-        "Haul-away of old door",
-        "Lifetime limited warranty",
-      ],
-    },
-    {
-      tier: "Better",
-      name: "Carriage House",
-      range: "$1,700 - $2,800",
-      featured: true,
-      includes: [
-        "Steel carriage house door",
-        "Up to R-16.22 insulation",
-        "Decorative hardware kit",
-        "TorqueMaster spring system",
-        "Professional installation",
-        "Haul-away of old door",
-        "Lifetime limited warranty",
-      ],
-    },
-    {
-      tier: "Premium",
-      name: "Designer Fiberglass",
-      range: "$2,800 - $4,000",
-      includes: [
-        "Fiberglass carriage house door",
-        "Up to R-10.25 insulation",
-        "Premium woodgrain finish",
-        "Professional installation",
-        "Haul-away of old door",
-        "Lifetime limited warranty",
-      ],
-    },
-  ],
-  serviceAreaHeading: "Wayne Dalton installation across Greater Cincinnati",
-  serviceAreaDescription:
-    "Artisan Door Co. installs Wayne Dalton residential and commercial garage doors throughout Mason, Montgomery, Indian Hill, West Chester, Liberty Township, Loveland, and the wider Cincinnati metro. We also handle Wayne Dalton commercial projects for local businesses.",
-  faqs: wayneDaltonFaqs,
-  faqSchemaJson: buildFaqSchema(wayneDaltonFaqs),
-  localBusinessSchemaJson: buildLocalBusinessSchema("Wayne Dalton"),
-  relatedPages: [
-    { label: "Clopay", title: "Clopay Garage Doors", href: "/brands/clopay" },
-    { label: "Amarr", title: "Amarr Garage Doors", href: "/brands/amarr" },
-    { label: "C.H.I.", title: "C.H.I. Overhead Doors", href: "/brands/chi" },
-    { label: "CGI", title: "CGI Garage Doors", href: "/brands/cgi" },
-    { label: "All Doors", title: "Door Styles & Types", href: "/doors" },
-  ],
-  ctaHeading: "Ready to see Wayne Dalton on your home?",
-  ctaSubtitle:
-    "Get a free on-site estimate with no pressure and no hidden fees. Residential and commercial doors from a single trusted source.",
-};
-
-/* ========================================================================== */
-/*  CGI (FORMERLY INVICTA)                                                    */
-/* ========================================================================== */
-
-const cgiFaqs: { question: string; answer: string }[] = [
-  {
-    question: "What is CGI and how is it related to Invicta?",
-    answer:
-      "CGI is the <strong>current brand name for doors formerly sold under the Invicta label</strong>. The product line, manufacturing quality, and warranty terms remain the same. If you have heard us reference Invicta in the past, we are now carrying the same products under the CGI name. Artisan Door Co. is one of a select number of authorized CGI dealers in the Cincinnati area.",
-  },
-  {
-    question: "Why would I choose CGI over a bigger brand like Clopay or Amarr?",
-    answer:
-      "CGI is a <strong>dealer-exclusive brand</strong>, which means you will not see the same door on every house in your neighborhood. The product quality is on par with the major manufacturers, but the exclusivity and competitive pricing give you a distinct advantage. Many of our Mason and Montgomery customers choose CGI specifically because they want something different.",
-  },
-  {
-    question: "What collections does CGI offer?",
-    answer:
-      "CGI offers three main product lines: the <strong>Series 100 (value steel), Series 200 (insulated mid-range), and Series 300 (premium insulated)</strong>. Each series is available in raised panel, carriage house, and contemporary styles. The Series 300 is our best-seller for homeowners who want strong insulation at a competitive price.",
-  },
-  {
-    question: "How does CGI pricing compare to other brands?",
-    answer:
-      "CGI doors are typically <strong>10 to 20 percent less expensive</strong> than comparable models from Clopay or C.H.I. at equivalent insulation and gauge levels. Because CGI is a newer brand with lower marketing overhead, the savings get passed through to the homeowner. Installed pricing in the Cincinnati area starts around $950.",
-  },
-  {
-    question: "Does CGI offer a lifetime warranty?",
-    answer:
-      "Yes. Every CGI residential door comes with a <strong>lifetime limited warranty</strong> on the door sections, which is consistent with what Clopay, Amarr, and C.H.I. offer. The warranty covers manufacturing defects in materials and workmanship for as long as the original purchaser owns the home.",
-  },
-  {
-    question: "Can I get a CGI door in a carriage house style?",
-    answer:
-      "Absolutely. CGI offers <strong>carriage house designs across all three series</strong>. The Series 200 and Series 300 carriage house models include decorative hardware and window inserts as standard. They are a popular choice in Montgomery, Indian Hill, and the historic neighborhoods of Cincinnati where carriage house doors complement the existing architecture.",
-  },
-];
-
-const cgi: BrandData = {
-  slug: "cgi",
-  name: "CGI",
-  title: "CGI Garage Doors Cincinnati | Authorized Dealer | Artisan Door Co.",
-  metaDescription:
-    "Authorized CGI (formerly Invicta) dealer in Mason & Cincinnati OH. Series 100, 200 & 300 steel doors. Dealer-exclusive, lifetime warranty. Free estimates.",
-  eyebrow: "Authorized CGI Dealer",
-  heroSubtitle:
-    "Dealer-exclusive quality at a price that makes sense. CGI (formerly Invicta) delivers premium steel construction and lifetime warranty coverage without the big-brand markup.",
+    "Dealer-exclusive quality at a price that makes sense. Invicta delivers premium steel construction and lifetime warranty coverage without the big-brand markup.",
   stats: [
     { value: "Newer", label: "Brand Era" },
     { value: "R-16", label: "Max Insulation" },
@@ -888,11 +706,11 @@ const cgi: BrandData = {
     { value: "Dealer-Only", label: "Availability" },
   ],
   overview: {
-    heading: "Why Cincinnati homeowners choose CGI",
+    heading: "Why Cincinnati homeowners choose Invicta",
     paragraphs: [
-      "CGI, formerly known as Invicta, is a dealer-exclusive garage door brand that delivers strong value without cutting corners. If you have looked at Clopay or C.H.I. and liked what you saw but felt the pricing was a stretch, CGI deserves your attention. The construction quality is comparable, the warranty is identical, and the price is lower.",
-      "Because CGI sells exclusively through authorized installers like Artisan Door Co., you get a door that your neighbors cannot pick up at a retail store. The three-series lineup (100, 200, 300) covers everything from a basic steel replacement to a fully insulated premium door with carriage house detailing.",
-      "We have been installing CGI doors across the Mason, Montgomery, and Greater Cincinnati area since the brand launched. The feedback from homeowners has been overwhelmingly positive, particularly on the Series 300 line, which offers R-16 insulation and woodgrain finishes at a price that undercuts the competition by a meaningful margin.",
+      "Invicta is a dealer-exclusive garage door brand that delivers strong value without cutting corners. If you have looked at Clopay or C.H.I. and liked what you saw but felt the pricing was a stretch, Invicta deserves your attention. The construction quality is comparable, the warranty is identical, and the price is lower.",
+      "Because Invicta sells exclusively through authorized installers like Artisan Door Co., you get a door that your neighbors cannot pick up at a retail store. The three-series lineup (100, 200, 300) covers everything from a basic steel replacement to a fully insulated premium door with carriage house detailing.",
+      "We have been installing Invicta doors across the Mason, Montgomery, and Greater Cincinnati area since the brand launched. The feedback from homeowners has been overwhelmingly positive, particularly on the Series 300 line, which offers R-16 insulation and woodgrain finishes at a price that undercuts the competition by a meaningful margin.",
     ],
   },
   collections: [
@@ -928,7 +746,7 @@ const cgi: BrandData = {
       tier: "Best",
       name: "Series 300",
       description:
-        "Premium insulated steel doors with polyurethane core and woodgrain finishes. The flagship CGI product offering the highest insulation and most design options in the lineup.",
+        "Premium insulated steel doors with polyurethane core and woodgrain finishes. The flagship Invicta product offering the highest insulation and most design options in the lineup.",
       specs: [
         { label: "Material", value: "Steel" },
         { label: "Insulation", value: "R-12 to R-16" },
@@ -981,20 +799,19 @@ const cgi: BrandData = {
       ],
     },
   ],
-  serviceAreaHeading: "CGI installation across Greater Cincinnati",
+  serviceAreaHeading: "Invicta installation across Greater Cincinnati",
   serviceAreaDescription:
-    "Artisan Door Co. is one of a select number of authorized CGI dealers in Ohio. We install CGI doors throughout Mason, Montgomery, Indian Hill, West Chester, Liberty Township, Loveland, and the wider Cincinnati metro.",
-  faqs: cgiFaqs,
-  faqSchemaJson: buildFaqSchema(cgiFaqs),
-  localBusinessSchemaJson: buildLocalBusinessSchema("CGI"),
+    "Artisan Door Co. is one of a select number of authorized Invicta dealers in Ohio. We install Invicta doors throughout Mason, Montgomery, Indian Hill, West Chester, Liberty Township, Loveland, and the wider Cincinnati metro.",
+  faqs: invictaFaqs,
+  faqSchemaJson: buildFaqSchema(invictaFaqs),
+  localBusinessSchemaJson: buildLocalBusinessSchema("Invicta"),
   relatedPages: [
     { label: "Clopay", title: "Clopay Garage Doors", href: "/brands/clopay" },
     { label: "Amarr", title: "Amarr Garage Doors", href: "/brands/amarr" },
     { label: "C.H.I.", title: "C.H.I. Overhead Doors", href: "/brands/chi" },
-    { label: "Wayne Dalton", title: "Wayne Dalton Garage Doors", href: "/brands/wayne-dalton" },
-    { label: "All Doors", title: "Door Styles & Types", href: "/doors" },
+    { label: "All Styles", title: "Door Styles & Types", href: "/styles" },
   ],
-  ctaHeading: "Ready to see CGI on your home?",
+  ctaHeading: "Ready to see Invicta on your home?",
   ctaSubtitle:
     "Get a free on-site estimate with no pressure and no hidden fees. Dealer-exclusive quality at a price that makes sense.",
 };
@@ -1007,8 +824,7 @@ export const brands: Record<string, BrandData> = {
   clopay,
   amarr,
   chi,
-  "wayne-dalton": wayneDalton,
-  cgi,
+  invicta,
 };
 
 export const brandSlugs = Object.keys(brands);

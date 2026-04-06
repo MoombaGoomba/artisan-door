@@ -26,7 +26,7 @@ export default function MaterialsHubPage() {
           {materialList.map((m) => (
             <Link
               key={m.slug}
-              href={`/doors/materials/${m.slug}`}
+              href={`/materials/${m.slug}`}
               className="block border border-border hover:border-gold transition-colors p-6"
             >
               <p className="font-heading text-[10px] uppercase tracking-[0.18em] text-gold mb-1.5">

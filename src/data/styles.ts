@@ -101,7 +101,7 @@ export const styles: Record<string, StyleData> = {
       paragraphs: [
         "Traditional raised panel garage doors are the most common style installed across Ohio and throughout the United States. Their balanced, symmetrical panel design complements colonial, ranch, craftsman, and virtually every other residential architecture you will find in neighborhoods from West Chester to Hyde Park.",
         "Built from galvanized steel with optional polyurethane or polystyrene insulation cores, traditional doors deliver solid R-6 to R-12 thermal performance at a price point that fits most budgets. They are low-maintenance, resist dents and corrosion, and are available in dozens of colors and panel configurations from every major manufacturer.",
-        "We install traditional raised panel doors from Clopay, Amarr, CHI, Wayne Dalton, and other leading brands. Installed pricing ranges from $900 to $2,000 depending on size, insulation, and finish. As the most widely manufactured style, replacement panels and hardware are always readily available, keeping long-term ownership costs low.",
+        "We install traditional raised panel doors from Clopay, Amarr, CHI, Invicta, and other leading brands. Installed pricing ranges from $900 to $2,000 depending on size, insulation, and finish. As the most widely manufactured style, replacement panels and hardware are always readily available, keeping long-term ownership costs low.",
       ],
     },
     faqs: [
@@ -118,7 +118,7 @@ export const styles: Record<string, StyleData> = {
       {
         question: "Which brands make traditional raised panel doors?",
         answer:
-          "Every major garage door manufacturer produces traditional raised panel models, including <strong>Clopay</strong>, <strong>Amarr</strong>, <strong>CHI</strong>, and <strong>Wayne Dalton</strong>. This gives you a wide selection of price points, colors, and insulation levels. We can walk you through the options during a free estimate at your Cincinnati-area home.",
+          "Every major garage door manufacturer produces traditional raised panel models, including <strong>Clopay</strong>, <strong>Amarr</strong>, <strong>CHI</strong>, and <strong>Invicta</strong>. This gives you a wide selection of price points, colors, and insulation levels. We can walk you through the options during a free estimate at your Cincinnati-area home.",
       },
       {
         question: "Can I upgrade from a non-insulated to an insulated traditional door?",
@@ -138,7 +138,6 @@ export const styles: Record<string, StyleData> = {
     ],
     relatedPages: [
       { label: "Brand", title: "Clopay Garage Doors", href: "/brands/clopay" },
-      { label: "Brand", title: "Wayne Dalton Garage Doors", href: "/brands/wayne-dalton" },
       { label: "Material", title: "Steel Garage Doors", href: "/materials/steel" },
       { label: "Style", title: "Carriage House Doors", href: "/styles/carriage-house" },
       { label: "Style", title: "Flush Panel Doors", href: "/styles/flush-panel" },
@@ -287,7 +286,7 @@ export const styles: Record<string, StyleData> = {
     name: "Flush Panel",
     title: "Flush Panel Garage Doors in Mason & Cincinnati, OH",
     metaDescription:
-      "Flush panel garage doors with a smooth, modern flat face. Installed in Mason, Cincinnati, and Greater Ohio. Clopay Bridgeport, Wayne Dalton models from $1,200.",
+      "Flush panel garage doors with a smooth, modern flat face. Installed in Mason, Cincinnati, and Greater Ohio. Clopay Bridgeport models from $1,200.",
     eyebrow: "Smooth & Modern",
     heroSubtitle:
       "A smooth, flat-faced garage door that delivers understated modern style. Flush panel doors are gaining traction across Cincinnati for homeowners who want a clean aesthetic without the premium price of full-view glass.",
@@ -301,7 +300,7 @@ export const styles: Record<string, StyleData> = {
       heading: "The Understated Modern Door for Ohio Homes",
       paragraphs: [
         "Flush panel garage doors feature a completely smooth, flat exterior surface with no raised or recessed panels. This creates an uninterrupted plane that reads as modern, minimal, and intentional. It is a popular choice for homeowners in Mason, West Chester, and Cincinnati who want a contemporary feel without the higher cost of aluminum and glass doors.",
-        "Built from insulated steel, flush panel doors from Clopay Bridgeport and Wayne Dalton offer R-values from R-6 to R-16. They are available in a wide range of factory-applied colors and can also be painted on-site to match any exterior palette. Woodgrain textured finishes provide the look of natural wood while maintaining the low-maintenance benefits of steel.",
+        "Built from insulated steel, flush panel doors from Clopay Bridgeport and Invicta offer R-values from R-6 to R-16. They are available in a wide range of factory-applied colors and can also be painted on-site to match any exterior palette. Woodgrain textured finishes provide the look of natural wood while maintaining the low-maintenance benefits of steel.",
         "Installed pricing typically ranges from $1,200 to $2,500, making flush panel doors one of the most accessible entry points into modern garage door design. They pair well with horizontal siding, stucco, stone, and mixed-material facades that are common in Cincinnati's newer construction and renovation projects.",
       ],
     },
@@ -324,7 +323,7 @@ export const styles: Record<string, StyleData> = {
       {
         question: "Which brands make flush panel garage doors?",
         answer:
-          "The primary flush panel models we install are the <strong>Clopay Bridgeport</strong> and <strong>Wayne Dalton</strong> flush series. Both offer strong insulation, color variety, and smooth or textured finishes. We can help you compare these options during a free in-home estimate anywhere in the Greater Cincinnati area.",
+          "The primary flush panel models we install are the <strong>Clopay Bridgeport</strong> and <strong>Invicta</strong> flush series. Both offer strong insulation, color variety, and smooth or textured finishes. We can help you compare these options during a free in-home estimate anywhere in the Greater Cincinnati area.",
       },
       {
         question: "How does a flush panel door compare to a contemporary door?",
@@ -339,7 +338,6 @@ export const styles: Record<string, StyleData> = {
     ],
     relatedPages: [
       { label: "Brand", title: "Clopay Garage Doors", href: "/brands/clopay" },
-      { label: "Brand", title: "Wayne Dalton Garage Doors", href: "/brands/wayne-dalton" },
       { label: "Material", title: "Steel Garage Doors", href: "/materials/steel" },
       { label: "Style", title: "Contemporary Doors", href: "/styles/contemporary" },
       { label: "Style", title: "Traditional Doors", href: "/styles/traditional" },

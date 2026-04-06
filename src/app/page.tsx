@@ -17,7 +17,7 @@ const serviceCards = [
     num: "01",
     title: "New Door Installation",
     desc: "Carriage house, insulated steel, modern aluminum. Good / Better / Best presented on every quote. We carry it all.",
-    link: "/doors",
+    link: "/styles",
     linkText: "See Doors \u2192",
   },
   {
@@ -286,7 +286,7 @@ export default function HomePage() {
 
         <div className="mt-5">
           <Link
-            href="/doors"
+            href="/styles"
             className="inline-block border border-white/[0.22] text-white/65 text-[11px] uppercase tracking-[0.08em] px-6 py-3 hover:border-white/40 hover:text-white transition-colors"
           >
             View Full Gallery &rarr;

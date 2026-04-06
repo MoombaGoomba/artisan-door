@@ -53,8 +53,7 @@ export default function BrandPageContent({ brandData }: BrandDataProps) {
       <Breadcrumb
         items={[
           { label: "Home", href: "/" },
-          { label: "Garage Doors", href: "/doors" },
-          { label: "Brands", href: "/doors/brands" },
+          { label: "Brands", href: "/brands" },
           { label: brandData.name },
         ]}
       />
