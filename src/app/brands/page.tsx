@@ -2,11 +2,12 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { brands } from "@/data/brands";
 import { PageHero, Breadcrumb, BottomCTA } from "@/components/seo";
+import { BrandPartners } from "@/components/BrandPartners";
 
 export const metadata: Metadata = {
   title: "Garage Door Brands | Artisan Door Co. \u2014 Cincinnati OH",
   description:
-    "Compare top garage door brands we install in Cincinnati: Clopay, Amarr, C.H.I., Wayne Dalton, and CGI. Authorized dealer with expert installation.",
+    "Compare top garage door brands we install in Cincinnati: Clopay, Amarr, C.H.I., and Invicta. Authorized dealer with expert installation.",
 };
 
 const brandList = Object.values(brands);
@@ -17,7 +18,6 @@ export default function BrandsPage() {
       <Breadcrumb
         items={[
           { label: "Home", href: "/" },
-          { label: "Garage Doors", href: "/doors" },
           { label: "Brands" },
         ]}
       />
@@ -40,7 +40,7 @@ export default function BrandsPage() {
           {brandList.map((brand) => (
             <Link
               key={brand.slug}
-              href={`/doors/brands/${brand.slug}`}
+              href={`/brands/${brand.slug}`}
               className="block bg-white border border-border p-7 hover:border-gold transition-colors group"
             >
               <div className="font-heading text-[10px] uppercase tracking-[0.14em] text-gold mb-2">
@@ -59,6 +59,8 @@ export default function BrandsPage() {
           ))}
         </div>
       </section>
+
+      <BrandPartners />
 
       <BottomCTA
         heading="Not sure which brand is right for&nbsp;you?"

@@ -34,7 +34,7 @@ export const materials: Record<string, MaterialData> = {
       paragraphs: [
         "Steel garage doors account for over 70% of new installations across Mason, West Chester, and greater Cincinnati. The reason is simple: steel offers the best combination of strength, insulation options, and affordability. Whether you need a basic builder-grade door or a premium carriage-house design, there is a steel option to match.",
         "Modern steel doors come in a huge range of styles, from flush contemporary panels to stamped designs that mimic real wood grain. They resist denting better than aluminum, they never warp like wood, and they require little more than an occasional wash to look their best for decades.",
-        "At Artisan Door Co. we install steel doors from Clopay, Amarr, CHI, Wayne Dalton, and Raynor. Installed prices typically range from $900 to $2,500 depending on insulation, gauge, and design. Every installation includes professional balancing, weather-seal upgrades, and a workmanship guarantee.",
+        "At Artisan Door Co. we install steel doors from Clopay, Amarr, CHI, Invicta, and Raynor. Installed prices typically range from $900 to $2,500 depending on insulation, gauge, and design. Every installation includes professional balancing, weather-seal upgrades, and a workmanship guarantee.",
       ],
     },
     faqs: [
@@ -56,7 +56,7 @@ export const materials: Record<string, MaterialData> = {
       {
         question: "What steel door brands do you install near Cincinnati?",
         answer:
-          "Artisan Door Co. installs steel doors from <strong>Clopay, Amarr, CHI, Wayne Dalton, and Raynor</strong>. All major brands offer steel in multiple gauges and insulation levels. We help Mason and Cincinnati homeowners choose the brand and model that best fits their budget and style.",
+          "Artisan Door Co. installs steel doors from <strong>Clopay, Amarr, CHI, Invicta, and Raynor</strong>. All major brands offer steel in multiple gauges and insulation levels. We help Mason and Cincinnati homeowners choose the brand and model that best fits their budget and style.",
       },
       {
         question: "How much does a steel garage door cost installed in Mason?",

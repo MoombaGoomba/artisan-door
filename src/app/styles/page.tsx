@@ -4,6 +4,7 @@ import { styles } from "@/data/styles";
 import { Breadcrumb } from "@/components/seo/Breadcrumb";
 import { PageHero } from "@/components/seo/PageHero";
 import { BottomCTA } from "@/components/seo/BottomCTA";
+import { StyleShowcase } from "@/components/StyleShowcase";
 
 export const metadata: Metadata = {
   title: "Garage Door Styles | Artisan Door Co. — Cincinnati OH",
@@ -19,7 +20,6 @@ export default function StylesHubPage() {
       <Breadcrumb
         items={[
           { label: "Home", href: "/" },
-          { label: "Garage Doors", href: "/doors" },
           { label: "Door Styles" },
         ]}
       />
@@ -42,7 +42,7 @@ export default function StylesHubPage() {
           {styleEntries.map((style) => (
             <Link
               key={style.slug}
-              href={`/doors/styles/${style.slug}`}
+              href={`/styles/${style.slug}`}
               className="block border border-border hover:border-gold transition-colors p-6"
             >
               <p className="font-heading text-[10px] uppercase tracking-[0.1em] text-gold mb-1.5">
@@ -61,6 +61,8 @@ export default function StylesHubPage() {
           ))}
         </div>
       </section>
+
+      <StyleShowcase />
 
       <BottomCTA
         heading="Not Sure Which Style Is Right?"

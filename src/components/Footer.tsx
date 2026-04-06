@@ -1,9 +1,10 @@
 import Link from "next/link";
 
 const footerBrands = [
-  { label: "Clopay Doors", href: "/doors/brands/clopay" },
-  { label: "Amarr Doors", href: "/doors/brands/amarr" },
-  { label: "CHI Doors", href: "/doors/brands/chi" },
+  { label: "Clopay Doors", href: "/brands/clopay" },
+  { label: "Amarr Doors", href: "/brands/amarr" },
+  { label: "CHI Doors", href: "/brands/chi" },
+  { label: "Invicta Doors", href: "/brands/invicta" },
   { label: "LiftMaster Openers", href: "/openers/brands/liftmaster" },
   { label: "Genie Openers", href: "/openers/brands/genie" },
 ];

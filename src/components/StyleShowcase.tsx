@@ -1,10 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import Image from "next/image";
 import { FadeUp, StaggerChildren, StaggerItem } from "@/components/AnimatedSection";
-
-/* ─── Data ─────────────────────────────────────────────────── */
 
 const styles = [
   {
@@ -93,54 +90,21 @@ const styles = [
   },
 ];
 
-const partners = [
-  {
-    name: "Invicta",
-    img: "/doors/invicta/short-raised-panel.png",
-    alt: "Invicta garage door on craftsman home",
-    tagline: "Exclusive to select installers",
-    desc: "Invicta produces a refined line of steel and faux-wood doors that aren\u2019t available at big-box stores. If you want something your neighbors don\u2019t have, start here.",
-  },
-  {
-    name: "CHI Overhead",
-    img: "/doors/chi/chi-brand.webp",
-    alt: "CHI Overhead woodgrain carriage house garage door",
-    tagline: "Built in Arthur, Illinois",
-    desc: "CHI is one of the most respected names in the residential door market. Their woodgrain steel doors are virtually indistinguishable from real wood — without the maintenance.",
-  },
-  {
-    name: "Clopay",
-    img: "https://www.clopaydoor.com/images/default-source/product-images/showcase-images/cr4l-d21-rec13-afp143r.webp?sfvrsn=8ae1d536_3",
-    alt: "Clopay Canyon Ridge carriage house door",
-    tagline: "America's #1 garage door brand",
-    desc: "Clopay sets the standard for consistency and warranty support. Their Canyon Ridge and Gallery collections offer some of the widest customization options in the industry.",
-  },
-  {
-    name: "Amarr",
-    img: "/doors/amarr/lincoln-long-panel.jpg",
-    alt: "Amarr Lincoln garage door on brick home",
-    tagline: "Built for the long haul",
-    desc: "Amarr manufactures a full line of residential and commercial doors backed by one of the strongest warranties in the business. Solid steel construction, great color selection.",
-  },
-];
-
-/* ─── Component ─────────────────────────────────────────────── */
-
-export function DoorsContent() {
+export function StyleShowcase() {
   return (
     <>
-      {/* Hero */}
-      <section className="pt-40 pb-24 bg-obsidian text-center px-4">
+      {/* Style Quick-Nav */}
+      <section className="bg-obsidian py-16 px-4 text-center">
         <FadeUp>
           <p className="font-heading text-xs uppercase tracking-[0.3em] text-gold mb-4">
-            Our Door Collection
+            Browse by Style
           </p>
-          <h1 className="font-display text-5xl sm:text-6xl font-light text-warm-white">
+          <h2 className="font-display text-4xl sm:text-5xl font-light text-warm-white mb-4">
             Find the style that fits<br />
             <em>your</em> home.
-          </h1>
-          <p className="mt-6 text-warm-white/50 font-body text-lg max-w-2xl mx-auto leading-relaxed">
-            From classic carriage house charm to floor-to-ceiling glass &mdash; we carry hundreds of combinations across four trusted brands. Browse by style, tell us what catches your eye, and we&apos;ll handle the rest.
+          </h2>
+          <p className="mt-4 text-warm-white/50 font-body text-lg max-w-2xl mx-auto leading-relaxed">
+            From classic carriage house charm to floor-to-ceiling glass &mdash; we carry hundreds of combinations across four trusted brands.
           </p>
           <div className="flex flex-wrap justify-center gap-3 mt-10">
             {["Carriage House", "Raised Panel", "Contemporary", "Full-View Glass"].map((label, i) => {
@@ -253,71 +217,6 @@ export function DoorsContent() {
           )}
         </div>
       ))}
-
-      {/* Brand Partners */}
-      <div className="h-px bg-gradient-to-r from-transparent via-gold/20 to-transparent" />
-      <section id="partners" className="bg-charcoal py-24 px-4">
-        <div className="max-w-7xl mx-auto">
-          <FadeUp className="text-center mb-16">
-            <p className="font-heading text-xs uppercase tracking-[0.3em] text-gold mb-4">
-              Trusted Partners
-            </p>
-            <h2 className="font-display text-4xl sm:text-5xl font-light text-warm-white mb-4">
-              Four great brands.<br />One installer you can trust.
-            </h2>
-            <p className="font-body text-warm-white/50 max-w-2xl mx-auto leading-relaxed">
-              Every brand we carry makes a quality product with a real warranty behind it. We work with all four because each brings something different &mdash; style strengths, price points, and lead times. We&apos;ll match you to the right one for your project.
-            </p>
-          </FadeUp>
-
-          <StaggerChildren className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {partners.map((p) => (
-              <StaggerItem key={p.name}>
-                <div className="border border-gold/10 overflow-hidden hover:border-gold/30 transition-colors duration-300 group">
-                  <div className="aspect-[3/2] relative overflow-hidden bg-slate-800">
-                    <Image
-                      src={p.img}
-                      alt={p.alt}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      unoptimized={p.img.startsWith("http")}
-                    />
-                  </div>
-                  <div className="p-6 bg-obsidian">
-                    <p className="font-display text-xl text-warm-white mb-1">{p.name}</p>
-                    <p className="font-heading text-xs uppercase tracking-widest text-gold mb-3">{p.tagline}</p>
-                    <p className="font-body text-warm-white/50 text-sm leading-relaxed">{p.desc}</p>
-                  </div>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerChildren>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="bg-obsidian py-24 px-4 text-center border-t border-warm-white/10">
-        <FadeUp>
-          <p className="font-heading text-xs uppercase tracking-[0.3em] text-gold mb-4">
-            Ready to Move Forward?
-          </p>
-          <h2 className="font-display text-4xl sm:text-5xl font-light text-warm-white mb-4">
-            Tell us what caught your eye.
-          </h2>
-          <p className="font-body text-warm-white/50 max-w-xl mx-auto leading-relaxed mb-10">
-            We&apos;ll put together a quote with two or three options at different price points &mdash; so you can choose what&apos;s right for your home and budget.
-          </p>
-          <Link
-            href="/contact"
-            className="inline-block font-heading text-sm uppercase tracking-wider bg-gold text-obsidian px-10 py-4 hover:bg-gold/90 transition-colors duration-200"
-          >
-            Get My Free Quote →
-          </Link>
-        </FadeUp>
-      </section>
-
-      <div className="h-16 md:h-0" />
     </>
   );
 }
